@@ -1,1 +1,13 @@
-A
+# The Frontend
+## Getting started
+- The first step to getting started on the front end of this project was to decide which framework to use. On a recommendation from our sponsor, we decided to go with Streamlit. This framework uses Python with which the team was already familiar, and this was one of the determining factors for moving forward with Streamlit. There is copious built-in functionality for Streamlit both for frontend and for connecting to backend, more on that later.
+- Following the decision on which framework to use for this project, the team had to come up with what it might realistically look like. This was done by brainstorming and creating a mock up of what the website might theoretically look like. After the initial brainstorming, some of the team went straight to the development via doing research into the Streamlit documentation which was immensely helpful.
+
+## Design Decisions/Limitations
+- The team was obviously limited at first by the lack of a backend connection to the front end. Because of this, most of the data used for testing had to be hard coded into the files rather than calling a database. This also means that there were certain tasks that could not realistically be completed at the beginning.
+- One decision made was to take the user to the login page directly on start-up. This seems relatively common and we did not see the need for any type of title page before the login page at this point. This was not hard to do, but it was slightly different than we had initially imagined as the website is ran off of a certain executable python file and the other files are used based on the file path of the originally ran python file. Because of this, the login page cannot be run first as it will not be "page" in the sense generally used in Streamlit.
+## Cooper's Contributions for Sprint 1
+- I was in charge of bringing the user to the login page on start up as discussed above. Along with this, I began the work on the home page of the website which we wanted to hold all collections of the user in. We have it set up currently so that there is the title of the collection, a view button, an edit button, and a remove button vertically and in that order for each collection that the user has. The edit button will let the user rename the selected collection. We also plan to implement a similar button within each collection page later on.
+- As was just mentioned, we have a button for viewing, editing, and removing a collection. I was responsible with the usability of these buttons with the help of Logan for the second and third buttons. When viewing the collection, the user is taken to a new page with the title of the collection and the contents of the collection displayed with buttons to view the individual elements. There will also be a button to add a new item to the collection and there is a button to take the user back to the home page when desired.
+## Logan's Contributions for Sprint 2
+-
