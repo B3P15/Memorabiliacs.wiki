@@ -46,3 +46,6 @@ Movies: {
 We access our database using streamlit and firebase using a backend service account. The user's collectibles (within their collections) are formatted as a list of references to the collectables contained in the outer storage (Movies, Pokemon, Music, etc). Using the generate_collections method, with the name of the collection as an input, the list of dictionaries representing the collectables can be generated. <br><br>
 
 Using this list, the front end can iterate through and generate all of the content within a user's collection.
+
+# Seeding Data
+Data, such as Pokémon cards, items, and music, has been taken from their respective api's and transferred into our database. Users each have their own collection of Pokémon cards and there are big lists for music and movies. This allows us to view how our website works and troubleshoot any problems we encounter.
