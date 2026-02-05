@@ -1,7 +1,7 @@
 ## API Usage
-In order to determine the content to load for an individual user's collection, we parse the user's collectionDB for stored identifiers to be used with external APIs to render images and collection item descriptions.<br>
+In order to determine the content to load for an individual user's collection, we parse the user's collectionDB for stored identifiers to be used with external APIs to render images and collection item descriptions. The inherent limitation of doing this is the time used to make the API calls. To mitigate this, we save the information received the first time we receive it. This allows us to query our database for the information before the API if it exists in our system.<br>
 
-Currently Utilized External APIs: [Apitcg](https://apitcg.com), [Rebrickable](https://github.com/xxao/rebrick), [discogs_client](https://github.com/joalla/discogs_client)
+Currently Utilized External APIs: [Apitcg](https://apitcg.com), [Rebrickable](https://github.com/xxao/rebrick), [internetarchive](https://github.com/jjjake/internetarchive), [TMDb](https://github.com/adamayoung/TMDb)
 
 In addition to writing methods for connecting to external servers, gathering information from our own database quickly is also very important. Utilizing streamlit's integrated sql connection, we are able to identify exactly the information we need to render and request from the external servers.
 
@@ -16,3 +16,19 @@ Currently implemented API methods:<br>
 This method returns descriptive information about the card we have searched for.<br><br>
 **game:** This represents the trading card game we are searching for (Pokemon, Yugioh, One Piece TCG).<br>
 **id:** This represents the field we are using to search for this card. For our use, the 'id' field will be the best as it is a unique identifier for the card. Using this, we can render images of the cards hosted by the external server.
+
+* **Utilizing internetarchive:** ``` search_internetarchive(creators: str, title: str, max_results: int)->dict ```<br><br>
+
+Search Internet Archive for audio items filtered to Vinyl or CD formats.<br><br>
+**creators:** comma-separated list of creators to search (OR'd together)<br>
+**title:** title or comma-separated titles to search (OR'd together)<br>
+**max_results:** maximum number of results to return (default 10)<br>
+Returns a list of dicts with keys: identifier, title, creator, thumbnail, format
+
+* **Utilizing TMDb:** ``` search_movies(query:str, max_results):->dict ```<br><br>
+
+Search TMDB for movies matching `query`.
+
+**query:** the query string to search for<br>
+**max_results:** Default is 10. Maximum number of results to return<br>
+Returns a list of dicts with keys: title, release_date, overview, poster_path, tmdb_id
