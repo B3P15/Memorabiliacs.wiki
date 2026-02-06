@@ -19,7 +19,7 @@ This method returns descriptive information about the card we have searched for.
 
 
 * **Utilizing apitcg:** ``` get_cards2(game: str, id: list[str])-> dict ```<br><br>
-This method utilizes the previous apitcg method to return a list of dictionaries of game cards. <br><br>
+This method utilizes the previous apitcg method to return a list of dictionaries of game cards. 
 
 
 * **Utilizing rebrickable:** ``` search_minifigs_rebrickable(query:str, max_results):->dict ```<br><br>
