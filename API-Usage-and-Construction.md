@@ -19,7 +19,7 @@ This method returns descriptive information about the card we have searched for.
 
 
 * **Utilizing apitcg:** ``` get_cards2(game: str, id: list[str[])-> dict ```<br><br>
-This method utilizes the previous apitcg method to return a list of dictionaries of game cards.
+This method utilizes the previous apitcg method to return a list of dictionaries of game cards.<br><br>
 
 * **Utilizing internetarchive:** ``` search_internetarchive(creators: str, title: str, max_results: int)->dict ```<br><br>
 
