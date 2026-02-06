@@ -18,7 +18,7 @@ This method returns descriptive information about the card we have searched for.
 **id:** This represents the field we are using to search for this card. For our use, the 'id' field will be the best as it is a unique identifier for the card. Using this, we can render images of the cards hosted by the external server. <br><br>
 
 
-* **Utilizing apitcg:** ``` get_cards2(game: str, id: list[str[])-> dict ```<br><br>
+* **Utilizing apitcg:** ``` get_cards2(game: str, id: list[str])-> dict ```<br><br>
 This method utilizes the previous apitcg method to return a list of dictionaries of game cards.<br><br>
 
 * **Utilizing internetarchive:** ``` search_internetarchive(creators: str, title: str, max_results: int)->dict ```<br><br>
