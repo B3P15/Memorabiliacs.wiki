@@ -23,11 +23,13 @@ This method utilizes the previous apitcg method to return a list of dictionaries
 
 
 * **Utilizing rebrickable:** ``` search_minifigs_rebrickable(query:str, max_results):->dict ```<br><br>
+Search Rebrickable for minifigs matching `query` (query can be part of any attribute present in the json, such as name or minifig_id)
 **query:** the query string to search for<br>
 **max_results:** Default is 10. Maximum number of results to return<br>
 Returns a list of dicts with keys: name, minifig_id, image_url<br><br>
 
 * **Utilizing rebrickable:** ``` search_sets_rebrickable(query:str, max_results):->dict ```<br><br>
+Search Rebrickable for sets matching `query`
 **query:** the query string to search for<br>
 **max_results:** Default is 10. Maximum number of results to return<br>
 Returns a list of dicts with keys: name, set_id, image_url, num_parts, year<br><br>
