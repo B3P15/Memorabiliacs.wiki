@@ -15,7 +15,7 @@ Currently implemented API methods:<br>
 
 This method returns descriptive information about the card we have searched for.<br><br>
 **game:** This represents the trading card game we are searching for (Pokemon, Yugioh, One Piece TCG).<br>
-**id:** This represents the field we are using to search for this card. For our use, the 'id' field will be the best as it is a unique identifier for the card. Using this, we can render images of the cards hosted by the external server.
+**id:** This represents the field we are using to search for this card. For our use, the 'id' field will be the best as it is a unique identifier for the card. Using this, we can render images of the cards hosted by the external server. <br><br>
 
 
 * **Utilizing apitcg:** ``` get_cards2(game: str, id: list[str[])-> dict ```<br><br>
