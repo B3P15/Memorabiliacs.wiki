@@ -25,7 +25,12 @@ This method utilizes the previous apitcg method to return a list of dictionaries
 * **Utilizing rebrickable:** ``` search_minifigs_rebrickable(query:str, max_results):->dict ```<br><br>
 **query:** the query string to search for<br>
 **max_results:** Default is 10. Maximum number of results to return<br>
-Returns a list of dicts with keys: title, release_date, overview, poster_path, tmdb_id
+Returns a list of dicts with keys: name, minifig_id, image_url<br><br>
+
+* **Utilizing rebrickable:** ``` search_sets_rebrickable(query:str, max_results):->dict ```<br><br>
+**query:** the query string to search for<br>
+**max_results:** Default is 10. Maximum number of results to return<br>
+Returns a list of dicts with keys: name, set_id, image_url, num_parts, year<br><br>
 
 * **Utilizing internetarchive:** ``` search_internetarchive(creators: str, title: str, max_results: int)->dict ```<br><br>
 
