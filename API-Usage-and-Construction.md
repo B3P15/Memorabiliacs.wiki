@@ -19,20 +19,21 @@ This method returns descriptive information about the card we have searched for.
 
 
 * **Utilizing apitcg:** ``` get_cards2(game: str, id: list[str])-> dict ```<br><br>
-This method utilizes the previous apitcg method to return a list of dictionaries of game cards.<br><br>
+This method utilizes the previous apitcg method to return a list of dictionaries of game cards.
 
 
 * **Utilizing rebrickable:** ``` search_minifigs_rebrickable(query:str, max_results):->dict ```<br><br>
-Search Rebrickable for minifigs matching `query` (query can be part of any attribute present in the json, such as name or minifig_id)
+Search Rebrickable for minifigs matching `query` (query can be part of any attribute present in the json, such as name or minifig_id)<br><br>
 **query:** the query string to search for<br>
 **max_results:** Default is 10. Maximum number of results to return<br>
-Returns a list of dicts with keys: name, minifig_id, image_url<br><br>
+Returns a list of dicts with keys: name, minifig_id, image_url
 
 * **Utilizing rebrickable:** ``` search_sets_rebrickable(query:str, max_results):->dict ```<br><br>
-Search Rebrickable for sets matching `query`
+
+Search Rebrickable for sets matching `query`<br><br>
 **query:** the query string to search for<br>
 **max_results:** Default is 10. Maximum number of results to return<br>
-Returns a list of dicts with keys: name, set_id, image_url, num_parts, year<br><br>
+Returns a list of dicts with keys: name, set_id, image_url, num_parts, year
 
 * **Utilizing internetarchive:** ``` search_internetarchive(creators: str, title: str, max_results: int)->dict ```<br><br>
 
