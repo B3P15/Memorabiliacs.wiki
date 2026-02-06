@@ -21,6 +21,12 @@ This method returns descriptive information about the card we have searched for.
 * **Utilizing apitcg:** ``` get_cards2(game: str, id: list[str])-> dict ```<br><br>
 This method utilizes the previous apitcg method to return a list of dictionaries of game cards.<br><br>
 
+
+* **Utilizing rebrickable:** ``` search_minifigs_rebrickable(query:str, max_results):->dict ```<br><br>
+**query:** the query string to search for<br>
+**max_results:** Default is 10. Maximum number of results to return<br>
+Returns a list of dicts with keys: title, release_date, overview, poster_path, tmdb_id
+
 * **Utilizing internetarchive:** ``` search_internetarchive(creators: str, title: str, max_results: int)->dict ```<br><br>
 
 Search Internet Archive for audio items filtered to Vinyl or CD formats.<br><br>
