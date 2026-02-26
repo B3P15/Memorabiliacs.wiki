@@ -54,23 +54,28 @@ Returns a list of dicts with keys: title, release_date, overview, poster_path, t
 
 ### Scanner/Upload for UPC
 
+### Scanner/Upload for UPC
+
+```
+#  Decodes barcodes from images using pyzbar library
 __decode_barcodes(image: Image.Image): -> list[dict[str,str]
-Decode barcodes from an image using the pyzbar library.
-	
-	Attempts to detect and decode barcodes (UPC, EAN, ISBN, etc.) from the provided image.
-	Requires pyzbar library to be available; returns empty list if not installed.
-	
-	Args:
-		image (Image.Image): PIL Image object to scan for barcodes.
-	
-	Returns:
-		list[dict[str, str]]: List of decoded barcodes, where each dict contains:
-			- 'type': The barcode type (e.g., 'EAN13', 'UPCA')
-			- 'data': The decoded barcode data as a string
-			Returns empty list if pyzbar is not available or no barcodes found.
-	
-	Example:
-		>>> img = Image.open('barcode.jpg')
-		>>> results = _decode_barcodes(img)
-		>>> # [{'type': 'EAN13', 'data': '1234567890123'}]
+
+# creates ~60 different variants of the original image to scan (grayscale, contrast, sharpening, scaling, rotation) to improve barcode detection (probably should make the default at some point as even with the enhancements it's barely slower)
+_enhance_variants(image: Image.Image) -> list[Image.Image]:
+
+# just the original decode but for the multiple variants
+_decode_with_enhancements(image: Image.Image) -> list[dict[str, str]]:
+
+# formatting enforncement to remove hyphens and spaces from the different types of barcodes for upcitemdb 
+_normalize_payload(payload: str) -> str:
+
+# Classifies barcodes by their available type. Currently supported ones are: UPC-A, UPC-E, EAN-13, EAN-8, ISBN-10, and ISBN-13. Need to limit to just EAN-13 and UPC-A at some point but for now it's good
+# _classify_code(code: str, barcode_type: str) -> str:
+
+# Filters and deduplicates decoded barcodes to extract only supported formats previously mentioned
+_extract_supported_codes(decoded: list[dict[str, str]]) -> list[dict[str, str]]:
+
+# Converts the user uploaded image to a PIL image for processing
+_load_image(uploaded_file: st.runtime.uploaded_file_manager.UploadedFile) -> Image.Image:
+```: 'EAN13', 'data': '1234567890123'}]
 	"""
