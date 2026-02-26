@@ -54,7 +54,8 @@ Returns a list of dicts with keys: title, release_date, overview, poster_path, t
 
 ### Scanner/Upload for UPC
 
-"""Decode barcodes from an image using the pyzbar library.
+__decode_barcodes(image: Image.Image): -> list[dict[str,str]
+Decode barcodes from an image using the pyzbar library.
 	
 	Attempts to detect and decode barcodes (UPC, EAN, ISBN, etc.) from the provided image.
 	Requires pyzbar library to be available; returns empty list if not installed.
