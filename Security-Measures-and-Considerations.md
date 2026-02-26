@@ -1,5 +1,6 @@
 ## Security Measures
 
-The largest security concern we have currently encountered is the potential for SQL injection. As our application functions by comparing user database information and external APIs for the rendering of content, we must ensure our queries are parameterized and that user inputs are not directly formatted into queries as plain text.<br>
-
-In addition, when it comes to adding information about a collectable into the user's database, we must account for the sanitization of user inputs for custom collections. 
+As we have migrated away from a SQL database, SQL injection is no longer a large concern for our application regarding user input. However, we still have a multitude of security measures we have implemented:
+* Password restrictions within user registration ensure proper passwords are established.
+* Data access is by design restricted to the user's data path. The only information users have access to is that which is searched from the database (outer level large data sets), and their own collections.
+* When running the application, users are connected to our database and secrets using a dedicated service account configured on firebase. This ensures that not every user has admin privileges, putting us in a position to deploy our application on streamlit during the second sprint next quarter.
