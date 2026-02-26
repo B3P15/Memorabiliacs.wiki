@@ -50,3 +50,26 @@ Search TMDB for movies matching `query`.
 **query:** the query string to search for<br>
 **max_results:** Default is 10. Maximum number of results to return<br>
 Returns a list of dicts with keys: title, release_date, overview, poster_path, tmdb_id
+
+
+### Scanner/Upload for UPC
+
+"""Decode barcodes from an image using the pyzbar library.
+	
+	Attempts to detect and decode barcodes (UPC, EAN, ISBN, etc.) from the provided image.
+	Requires pyzbar library to be available; returns empty list if not installed.
+	
+	Args:
+		image (Image.Image): PIL Image object to scan for barcodes.
+	
+	Returns:
+		list[dict[str, str]]: List of decoded barcodes, where each dict contains:
+			- 'type': The barcode type (e.g., 'EAN13', 'UPCA')
+			- 'data': The decoded barcode data as a string
+			Returns empty list if pyzbar is not available or no barcodes found.
+	
+	Example:
+		>>> img = Image.open('barcode.jpg')
+		>>> results = _decode_barcodes(img)
+		>>> # [{'type': 'EAN13', 'data': '1234567890123'}]
+	"""
