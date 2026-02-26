@@ -51,9 +51,6 @@ Search TMDB for movies matching `query`.
 **max_results:** Default is 10. Maximum number of results to return<br>
 Returns a list of dicts with keys: title, release_date, overview, poster_path, tmdb_id
 
-
-### Scanner/Upload for UPC
-
 ### Scanner/Upload for UPC
 
 ```
@@ -77,5 +74,4 @@ _extract_supported_codes(decoded: list[dict[str, str]]) -> list[dict[str, str]]:
 
 # Converts the user uploaded image to a PIL image for processing
 _load_image(uploaded_file: st.runtime.uploaded_file_manager.UploadedFile) -> Image.Image:
-```: 'EAN13', 'data': '1234567890123'}]
-	"""
+```
