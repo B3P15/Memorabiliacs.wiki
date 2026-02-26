@@ -45,7 +45,18 @@ Movies: {
 # Database Connectivity
 We access our database using streamlit and firebase using a backend service account. The user's collectibles (within their collections) are formatted as a list of references to the collectables contained in the outer storage (Movies, Pokemon, Music, etc). Using the generate_collections method, with the name of the collection as an input, the list of dictionaries representing the collectables can be generated. <br><br>
 
-Using this list, the front end can iterate through and generate all of the content within a user's collection.
+Using this list, the front end can iterate through and generate all of the content within a user's collection.<br><br>
+
+### Additional Setup
+During sprint 3, we migrated our application secrets to our google cloud project. This ensures that secrets are being accessed appropriately and are protected as intended. Some setup is required for the connection to google cloud secret manager, those steps can be found below:
+1. Install google cloud CLI
+2. Run ```gcloud init``` in powershell (select Y to login, n to computation range/location)
+3. Run ```pip install google-cloud-secret-manager```
+4. Run ```gcloud auth application-default login``` to save default credentials
+<br>
+We also implemented algolia indexing to allow searching within our firestore database. The required libraries are implemented in the requirements.txt file. No additional set up is required as long as connectivity to the google cloud secret manager has been configured.
 
 # Seeding Data
-Data, such as Pokémon cards, items, and music, has been taken from their respective api's and transferred into our database. Users each have their own collection of Pokémon cards and there are big lists for music and movies. This allows us to view how our website works and troubleshoot any problems we encounter.
+Data, such as Pokémon cards, items, and music, has been taken from their respective api's and transferred into our database. Users each have their own collection of Pokémon cards and there are big lists for music and movies. This allows us to view how our website works and troubleshoot any problems we encounter.<br>
+
+During the first sprint of next quarter, we will spend extensive time seeding our database using these external APIs. Doing so will limit the amount of external calls our application can make, and ensure quick processing of information.
