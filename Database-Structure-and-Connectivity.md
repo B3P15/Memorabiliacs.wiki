@@ -59,4 +59,7 @@ We also implemented algolia indexing to allow searching within our firestore dat
 # Seeding Data
 Data, such as Pokémon cards, items, and music, has been taken from their respective api's and transferred into our database. Users each have their own collection of Pokémon cards and there are big lists for music and movies. This allows us to view how our website works and troubleshoot any problems we encounter.<br>
 
-During the first sprint of next quarter, we will spend extensive time seeding our database using these external APIs. Doing so will limit the amount of external calls our application can make, and ensure quick processing of information.
+So far, we have seeded data for Pokemon Cards, OnePiece Cards, Dragonball Cards, Digimon Cards, and Some movies. As users add custom collectibles and utilize the UPC scanning functionality, their information will be added to our database as well.
+
+# Data and Resource Caching
+One inherent issue with how Streamlit operates is that every time a page is refreshed or a page element is interacted with that triggers an action, the entire page script reruns. To avoid unnecessary authentication calls and database resource usage, we utilize Streamlit's built in caching features. This enables us to store the returns of functions associated with input parameters, allowing for multiple collections within a user's profile to be cached simultaneously, reducing the loading time.
