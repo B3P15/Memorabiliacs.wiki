@@ -6,11 +6,13 @@ Shown below is the basic structure of the data within our database:
 Users:  {
    UserID : UUID,
    Collections: {
-      DefaultCollection : [item1, item2],
-      Pokemon: [reference to pokemon card with id="base1-1", reference to pokemon card with id="bw10-11"]
+      DefaultCollection_type : [item1, item2],
+      Pokemon_Pokemon: [{dict with card 1 info}, {dict with card 2 info}] -> (Each card dict contains {items} and {settings})
    },
    base: str, (user custom theme)
    backgroundcolor : str, (user custom theme)
+   font: str, (user custom font)
+   textcolor: str, (user custom textcolor)
    email: str,
    username: str
 }
