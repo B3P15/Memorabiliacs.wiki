@@ -46,3 +46,5 @@
 - Some secondary, smaller tasks I did this sprint also include refactoring our items to have more presentable field names, adding some more settings to the collections, and small touch ups here and there to make the whole webapp feel put together and finished. 
 ### Cooper
 - During this sprint, I worked on background images. I added a dropdown in the settings page that has a textbox and a checkbox. The checkbox is a boolean for displaying the background image, and the url is for the link to the picture that should be used for the background image. Additionally, the checkbox is initially populated with the current url being used.
+### Kieran
+- During Sprint 5, I modified the UI on the search page to make everything take up an appropriate amount of space on the screen. Elements on the search page no longer take 100% of the screen width. I also moved the settings button to a more appropriate location (bottom of the sidebar with a gear icon). Additionally, there are now sound effects implemented for adding and deleting collectibles and toggleable ambient music that plays in the background.
