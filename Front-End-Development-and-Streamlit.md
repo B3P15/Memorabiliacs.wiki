@@ -48,3 +48,6 @@
 - During this sprint, I worked on background images. I added a dropdown in the settings page that has a textbox and a checkbox. The checkbox is a boolean for displaying the background image, and the url is for the link to the picture that should be used for the background image. Additionally, the checkbox is initially populated with the current url being used.
 ### Kieran
 - During Sprint 5, I modified the UI on the search page to make everything take up an appropriate amount of space on the screen. Elements on the search page no longer take 100% of the screen width. I also moved the settings button to a more appropriate location (bottom of the sidebar with a gear icon). Additionally, there are now sound effects implemented for adding and deleting collectibles and toggleable ambient music that plays in the background.
+## Sprint 6
+### Logan
+- For this sprint, I mainly worked on touch-ups and finishing the overall experience. For that, I implemented a wish list that users can have. This 'shadow' adds an item to their collection in a separate grouping. These wishlisted items are not technically in the user's items, so there is no interaction with sub collections. If a user adds an item already on their wishlist, it disappears from the wishlist. 
