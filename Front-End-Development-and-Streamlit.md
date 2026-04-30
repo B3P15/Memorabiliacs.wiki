@@ -51,3 +51,4 @@
 ## Sprint 6
 ### Logan
 - For this sprint, I mainly worked on touch-ups and finishing the overall experience. For that, I implemented a wish list that users can have. This 'shadow' adds an item to their collection in a separate grouping. These wishlisted items are not technically in the user's items, so there is no interaction with sub collections. If a user adds an item already on their wishlist, it disappears from the wishlist. 
+- Outside of wishlisting, I did some general cleanup of the code and added comments and stuff of that nature. 
