@@ -67,3 +67,6 @@ All current data has been seeded with the upload_pokemon_data function in backen
 
 # Data and Resource Caching
 One inherent issue with how Streamlit operates is that every time a page is refreshed or a page element is interacted with that triggers an action, the entire page script reruns. To avoid unnecessary authentication calls and database resource usage, we utilize Streamlit's built in caching features. This enables us to store the returns of functions associated with input parameters, allowing for multiple collections within a user's profile to be cached simultaneously, reducing the loading time.
+
+# Google Cloud Storage
+To enable users to upload custom collectibles and images, we created a google cloud storage bucket within our firestore project. This allows us to store actual image files as opposed to the urls we host for the seeded collectibles. This does require some translation at runtime to generate an image url with a ttl from the google cloud storage image path. However we ensured this translation will be consistent by storing user uploads in a bucket subfolder that is named using the user id. This ensures that users can only ever access the images that they have uploaded themselves.
