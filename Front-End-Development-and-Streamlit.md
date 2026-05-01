@@ -54,3 +54,5 @@
 - Outside of wishlisting, I did some general cleanup of the code and added comments and stuff of that nature. 
 ### Cooper
 - For this sprint, I mainly played an assisting and testing role. I helped Kieran in solving an issue we came across upon hosting the app. I assisted in investigating the issue and moving the theming from the config file to the session state.
+### Kieran
+- During this sprint, I worked a lot on fine tuning the UI elements and making the app feel more interactive. I created page specific css objects to ensure our app looks just like we want it to. I also added some small animations that trigger when the application is loaded and when a collection is entered. We also had to completely rework the way we were storing custom themes, as we discovered config files are globally shared across all active app session when the app is published to streamlit cloud. I also ensured that all text boxes have some sort of colored backing to ensure text is readable regardless of the background image/gradient settings. 
